@@ -1,0 +1,70 @@
+# ══════════════════════════════════════════════════════════════
+# Cropolis | .gitignore | Unity + Move project ignores
+# ══════════════════════════════════════════════════════════════
+
+# ── Unity Generated ──────────────────────────────────────────
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+asset_bundles/
+
+# ── IDE / OS ─────────────────────────────────────────────────
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+Thumbs.db
+.DS_Store
+*.swp
+*~
+
+# ── Unity Crash Reports ─────────────────────────────────────
+sysinfo.txt
+crashlytics-buildid.txt
+
+# ── Android Build Artifacts ──────────────────────────────────
+*.apk
+*.aab
+*.keystore
+!user.keystore
+*.jks
+
+# ── Unity Addressables ──────────────────────────────────────
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa.meta
+Assets/StreamingAssets/aa/
+
+# ── Plastic SCM ──────────────────────────────────────────────
+*.private.0
+*.private
+
+# ── Move / Sui ───────────────────────────────────────────────
+contracts/build/
+contracts/.aptos/
+.sui/
+*.mv
+
+# ── Package Manager ──────────────────────────────────────────
+node_modules/
+
+# ── Misc ─────────────────────────────────────────────────────
+*.log
