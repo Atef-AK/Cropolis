@@ -87,7 +87,7 @@ LABORERS: NFTs with XP, skills, aging (1500h retirement)
 ANIMALS: Chicken/Cow/Sheep/Bees/Bison/Dragon + cross-breeds
  Breed cost: 15-500 $POLIS. Rare variants: 2-10% chance.
 ══════════════════════════════════════════════════════════════
-SMART CONTRACT MODULES (/contracts/sources/)
+SMART CONTRACT MODULES (/Cropolis/contracts/sources/)
 ══════════════════════════════════════════════════════════════
 polis_token.move — $POLIS Coin<POLIS> 1B fixed
 seeds_exchange.move — Dynamic rate + atomic mint/burn
@@ -103,7 +103,7 @@ kiosk_market.move — NFT marketplace (Sui Kiosk)
 staking_vault.move — Stake $POLIS → earn SEEDS
 season_rewards.move — Weekly/season prize distribution
 ══════════════════════════════════════════════════════════════
-UNITY ASSET PATHS (all relative to Assets/)
+UNITY ASSET PATHS (all relative to /Cropolis/Assets/)
 ══════════════════════════════════════════════════════════════
 ThirdParty/SurvivalEngine/ — Survival Engine Online
 ThirdParty/CityBuilderKit/ — Classic City Builder Kit
@@ -139,9 +139,9 @@ CODING CONSTRAINTS (agent must always follow)
 CURRENT DEVELOPMENT STATE (UPDATE AFTER EVERY MISSION)
 ══════════════════════════════════════════════════════════════
 Current Phase: Phase 0 — Project Setup
-Last Mission: Mission 0.1 — Unity Setup + Android Configuration
-Next Mission: Mission 0.2 — Asset Import + URP Pipeline
-Open Issues: Unity project must be created via Unity Hub (see PHASE0_SETUP.md)
+Last Mission: Mission 0.2 — Asset Import (Conflict-Safe Sequence)
+Next Mission: Mission 0.3 — PlayFab + Sui SDK Integration
+Open Issues: Developer must follow IMPORT_LOG.md in Unity Editor (4 rounds)
 Last Updated: 2026-03-11
 Phase Checklist:
  [/] Phase 0 — Unity setup + all assets imported + Git
